@@ -1,18 +1,107 @@
-# 💫 About Me:
-🔭 **I'm currently working on:** AI-powered projects and responsive web applications.<br><br>👯 **I'm looking to collaborate on:** Open-source projects, AI/ML projects, and web development.<br><br>🤝 **I'm looking for help with:** Full-stack development, Artificial Intelligence, and Data Science.<br><br>🌱 **I'm currently learning:** Java, Python, DSA, React.js, and AI/ML.<br><br>💬 **Ask me about:** C programming, Data Structures, HTML, CSS, Bootstrap, and my projects.<br><br>⚡ **Fun fact:** I love turning ideas into real-world projects and learning something new every day!
+# 👋 Hi, I'm Anirudh Gowda!
 
+### 🚀 AI & Data Science Engineering Student | Aspiring Software Developer | AI Enthusiast
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/anirudh_gowda_007) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/anirudh-gowda-3242223ab?utm_source=share_via&utm_content=profile&utm_medium=member_android) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/anirudh_gowda_) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Anirudh Gowda) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anirudhgowda024@gmail.com) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=anirudhgowda-0007&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=anirudhgowda-0007&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=anirudhgowda-0007&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I enjoy building technology-driven solutions, exploring Artificial Intelligence, and developing responsive web applications. I'm passionate about turning innovative ideas into real-world projects and continuously improving my development skills.
 
 ---
-[![](https://komarev.com/ghpvc/?username=anirudhgowda-0007&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 💫 About Me
+
+- 🎓 **Education:** B.E. in Artificial Intelligence & Data Science
+- 🏫 **College:** BGS College
+- 🔭 **Currently Working On:** AI-powered applications and full-stack development.
+- 🌱 **Currently Learning:** Java, Python, JavaScript, React.js, Spring Boot, DSA and AI/ML.
+- 💡 **Strong Interest:** Artificial Intelligence, Data Science and Software Development.
+- 👯 **Open to Collaborate:** Open-source, AI/ML and Web Development projects.
+- 💬 **Ask Me About:** C Programming, DSA, HTML, CSS, Bootstrap and my projects.
+- ⚡ **Goal:** Build impactful technology and become a skilled AI & Data Science Engineer.
+
+---
+
+## 🚀 Featured Project
+
+### 🌾 AgroCare AI – AI-Powered Agriculture Platform
+
+An AI-powered agriculture platform designed to help farmers make smarter farming decisions.
+
+**Key Features:**
+- 🌱 AI-powered crop disease detection.
+- 🤖 Intelligent agricultural assistant.
+- 🌦️ Weather information and farming insights.
+- 🛒 Agricultural shop discovery.
+- 📊 Crop market price information.
+- 🌍 Multilingual farmer support.
+
+🔗 **Live Project:** [AgroCare AI](https://agrocare-ai.antideploy.app/)
+
+---
+
+## 💻 Tech Stack
+
+### Programming Languages
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Frontend Development
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=Canva&logoColor=white)
+![Windows Terminal](https://img.shields.io/badge/Windows_Terminal-4D4D4D?style=for-the-badge&logo=windows-terminal&logoColor=white)
+
+---
+
+## 📚 Currently Exploring
+
+- Data Structures and Algorithms
+- Java & Spring Boot
+- React.js and Full-Stack Development
+- Artificial Intelligence and Machine Learning
+- Generative AI and AI-powered applications
+- Git, GitHub and Open Source
+
+---
+
+## 🌐 Connect With Me
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/anirudh_gowda_007)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anirudh-gowda-3242223ab)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/anirudh_gowda_)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anirudhgowda024@gmail.com)
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=anirudhgowda-0007&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anirudhgowda-0007&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=anirudhgowda-0007&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🐍 Contribution Activity
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=anirudhgowda-0007&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
+</p>
+
+---
+
+### 💭 Developer Mindset
+
+*"Dream big, build consistently, learn continuously, and create technology that makes a difference."*
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
